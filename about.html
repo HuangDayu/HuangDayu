@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="/assets/css/auth.css">
+  <script src="/assets/js/crypto-js.min.js"></script>
+  <script src="/assets/js/decrypt.js"></script>
+  <script src="/assets/js/auth.js"></script>
+  <script src="/assets/js/main.js"></script>
+
+  
+
+  
+    <script src="/assets/js/auth_code.js"></script>
+  
+
+
+  
+    <script src="/assets/js/close_copy.js"></script>
+  
+
+  
+    <script async src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+  
+
+  <title>关于</title>
+
+  <link rel="shortcut icon" type="image/x-icon" href="/assets/private/icons/huangdayu.png" />
+  <link rel="stylesheet" href="/assets/css/main.css" />
+
+  <link rel="stylesheet" href="/assets/css/syntax.css" />
+</head><body a="light">
+    <main class="page-content" aria-label="Content">
+      <div class="w">
+        <div>
+    <a style="display: inline;text-align:left;float: left;" href="/">首页</a>
+    <a style="display: inline;text-align:right;float: right;" href="javascript:history.back()">返回</a>
+</div><h1>关于</h1>
+
+<p>我，不好，不坏，不特别出众，我只是敢不同。</p>
+
+<div class="box" id="box">
+    <p>恭喜你，发现了阅读密码 👋 </p>
+    <p>阅读密码是：域名@blog  🎉</p>
+</div>
+
+<style>
+  .box {
+    width: 320px;
+    min-height: 140px;
+    padding: 20px;
+    box-sizing: border-box;
+
+    margin: 100px auto;
+    
+    border: 2px dashed #4a90d9;
+    border-radius: 12px;
+    line-height: 1.7;
+    
+    opacity: 0;
+    transition: opacity 0.45s ease;
+    cursor: pointer;
+    user-select: none;
+  }
+
+  .box.show {
+    opacity: 1;
+    cursor: default;
+  }
+</style>
+
+<script>
+  const box = document.getElementById('box');
+
+  box.addEventListener('click', function handler() {
+    box.classList.add('show');
+    box.removeEventListener('click', handler); 
+  });
+</script>
+
+
+      </div>
+    </main>
+  </body>
+</html>

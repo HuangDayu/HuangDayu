@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="/assets/css/auth.css">
+  <script src="/assets/js/crypto-js.min.js"></script>
+  <script src="/assets/js/decrypt.js"></script>
+  <script src="/assets/js/auth.js"></script>
+  <script src="/assets/js/main.js"></script>
+
+  
+
+  
+    <script src="/assets/js/auth_code.js"></script>
+  
+
+
+  
+    <script src="/assets/js/close_copy.js"></script>
+  
+
+  
+    <script async src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+  
+
+  <title>JVM学习笔记</title>
+
+  <link rel="shortcut icon" type="image/x-icon" href="/assets/private/icons/huangdayu.png" />
+  <link rel="stylesheet" href="/assets/css/main.css" />
+
+  <link rel="stylesheet" href="/assets/css/syntax.css" />
+</head><body a="light">
+    <main class="page-content" aria-label="Content">
+      <div class="w">
+        <div>
+    <a style="display: inline;text-align:left;float: left;" href="/">首页</a>
+    <a style="display: inline;text-align:right;float: right;" href="javascript:history.back()">返回</a>
+</div><article>
+
+    <h1 class="post-header">JVM学习笔记</h1>
+
+    <p class="post-meta">huangdayu</p>
+
+    <p class="post-meta">
+        <time datetime="2017-07-02 00:00:00 +0800">2017-07-02</time>
+        503汉字
+        <span id="busuanzi_container_page_pv"><span id="busuanzi_value_page_pv"></span>次阅读</span>
+    </p>
+
+    
+        <p class="post-meta">Java虚拟机JVM调优</p>
+    
+
+    <div id="content">
+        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
+    </div><br/>
+<div>
+    <a class="prev-page-link" style="display: inline;text-align:left;float: left;" href="">上篇</a>
+    <a class="next-page-link" style="display: inline;text-align:right;float: right;" href="">下篇</a>
+</div>
+<br/>
+<p style="display: block;text-align:center;">©2012-<span id="current_year">2024</span> huangdayu.cn（大鱼叔叔的博客）私有版权 未经授权 不得转载</p>
+<br/></article>
+
+      </div>
+    </main>
+  </body>
+</html>
